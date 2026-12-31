@@ -6,12 +6,12 @@ import gradio as gr
 results.keys()
 dict_keys(['search_metadata', 'search_parameters', 'search_information', 'knowledge_graph', 'inline_images', 'top_stories', 'organic_results', 'related_searches', 'pagination', 'serpapi_pagination'])
 
-My api_key= "80b064ee5dd971935cdf6c205ea1620534456d660654a6066e6e286e36577620"
+My api_key= "You API KEYS"
 """
 
 class MyGoogleSearch :
 
-  def __init__(self, api_key="80b064ee5dd971935cdf6c205ea1620534456d660654a6066e6e286e36577620") :
+  def __init__(self, api_key="Your API Keys") :
     self.engine = "google"
     self.api_key = api_key
     self.results= {}
